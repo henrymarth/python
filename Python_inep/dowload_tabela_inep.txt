@@ -1,0 +1,4 @@
+Baixe os microdados desta url
+https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2024.zip
+
+Extraia e coloque a planilha .csv no mesmo diretório deste .txt com o nome: 'microdados_ed_basica_2024.csv'
